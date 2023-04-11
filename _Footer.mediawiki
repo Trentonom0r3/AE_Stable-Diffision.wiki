@@ -6,7 +6,8 @@ Finalizing depth2img controlnet option over the next few days.
 Adding other controlnet options after.
 
 Adding width/heighth sliders that will link to 'get mask' and related functions.
-    Figured out how to run 1280x720 inpaint+inpaint mask+ controlnet depth, takes forever, but will be adding the required commands to allow you to do so.
+    Figured out how to run 1280x720 inpaint+inpaint mask+ controlnet depth, takes forever, 
+    but will be adding the required commands to allow you to do so.
 
 
 
